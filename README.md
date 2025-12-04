@@ -37,7 +37,7 @@ Hardware Requirements
 
 - ESP32 DevKit V1
 - 2× RGB LEDs (common cathode or anode depending on wiring)
-- Tactile button (6×6 mm recommended)
+- Tactile button
 - Breadboard + wires
 
 ---
